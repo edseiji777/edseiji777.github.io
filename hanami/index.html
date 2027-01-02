@@ -1,1 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hanami JLPT — Flashcards de japonês do kana ao N1</title>
+<meta name="description" content="Estude para o JLPT com flashcards, gramática, quiz, simulado e plano até a prova. Kana, N5 e N4 grátis e completos, em português e inglês, funcionando offline.">
+<link rel="canonical" href="https://edseiji777.github.io/hanami/">
+<link rel="icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hanami JLPT — do kana ao N1">
+<meta property="og:description" content="7.808 palavras, 526 pontos de gramática, revisão espaçada, quiz, simulado e plano até a prova. Em português e inglês, offline.">
+<meta property="og:image" content="https://edseiji777.github.io/hanami/assets/og.jpg">
+<meta property="og:url" content="https://edseiji777.github.io/hanami/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Hanami JLPT","operatingSystem":"Android, iOS","applicationCategory":"EducationalApplication","inLanguage":["pt-BR","en"],"description":"Flashcards JLPT N5-N1 e kana, bilíngue português/inglês, offline, com revisão espaçada, quiz, simulado estendido e plano até a prova."}
+</script>
+<style>
+:root{--sand:#F2EFE3;--stone:#FBFAF3;--ink:#22302A;--moss:#3E5C48;--clay:#9A5B3C;--muted:rgba(34,48,42,.72);--line:#D5D8C4;--card:#FBFAF3;--accent:#A84E62;--accent-bg:#F7E3E0;--shadow:0 24px 60px rgba(34,48,42,.16);--radius:24px}
+[data-theme="dark"]{--sand:#0F1712;--stone:#18221B;--ink:#F0EBDD;--moss:#A9C6AE;--clay:#D9A37E;--muted:rgba(240,235,221,.74);--line:#2C3B31;--card:#18221B;--shadow:0 24px 60px rgba(0,0,0,.5)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans JP",sans-serif;background:var(--sand);color:var(--ink);line-height:1.55;overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--sand) 84%,transparent);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 0}
+.nav img{width:40px;height:40px;border-radius:11px}.nav b{font-size:1.12rem}.nav .sp{flex:1}
+.pillbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-weight:650;cursor:pointer;min-height:40px}
+.hero{position:relative;padding:64px 0 40px}
+.hero::before{content:"";position:absolute;inset:auto -10% -30% -10%;height:55%;background:repeating-radial-gradient(ellipse 90% 60% at 50% 115%,transparent 0 34px,color-mix(in srgb,var(--moss) 14%,transparent) 34px 35px,transparent 35px 70px);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative}
+.eyebrow{display:inline-flex;background:var(--accent-bg);color:var(--accent);font-weight:750;font-size:.86rem;padding:7px 14px;border-radius:999px}
+[data-theme="dark"] .eyebrow{background:#2A1E22;color:#E0A3AD}
+h1{font-size:clamp(2.5rem,6vw,4.3rem);line-height:1.04;letter-spacing:-.025em;margin:20px 0 18px;font-weight:850}
+h1 .hl{color:var(--moss)}
+.lede{font-size:clamp(1.05rem,2vw,1.28rem);color:var(--muted);max-width:34em}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 14px}
+.store-btn{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:var(--sand);text-decoration:none;border-radius:16px;padding:12px 20px;min-height:58px;transition:transform .18s ease,box-shadow .18s ease}
+[data-theme="dark"] .store-btn{background:#F0EBDD;color:#14201A}
+.store-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.store-btn svg{width:26px;height:26px;flex:none}
+.store-btn small{display:block;font-size:.72rem;opacity:.75;line-height:1.1}
+.store-btn strong{display:block;font-size:1.08rem;line-height:1.15}
+.cta-note{color:var(--muted);font-size:.94rem}.cta-note b{color:var(--ink)}
+.phone-zone{position:relative;display:flex;justify-content:center}
+.phone{width:min(330px,82vw);aspect-ratio:620/1237;border-radius:44px;background:#101613;padding:11px;box-shadow:var(--shadow);transform:rotate(2.2deg);position:relative}
+.phone::before{content:"";position:absolute;top:11px;left:50%;transform:translateX(-50%);width:34%;height:22px;background:#101613;border-radius:0 0 14px 14px;z-index:3}
+.phone .screen{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden;background:var(--stone)}
+.phone .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease}
+.phone .screen img.on{opacity:1}
+.chip-float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px;font-weight:750;box-shadow:var(--shadow);font-size:.92rem;z-index:4}
+.chip-float small{display:block;color:var(--muted);font-weight:600}
+.cf1{left:-6px;top:12%}.cf2{right:-4px;bottom:14%}
+.petal{position:absolute;border-radius:80% 4px 80% 4px;opacity:.5;pointer-events:none;animation:drift 11s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateY(0) rotate(0)}to{transform:translateY(26px) rotate(38deg)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px 0 8px;position:relative}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
+.stat b{font-size:clamp(1.5rem,3.4vw,2.2rem);display:block}.stat span{color:var(--muted);font-size:.92rem}
+section{padding:72px 0 8px}
+.kicker{color:var(--clay);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+h2{font-size:clamp(1.9rem,4.4vw,2.9rem);letter-spacing:-.022em;line-height:1.1;margin:10px 0 14px;font-weight:830}
+.sub{color:var(--muted);font-size:1.08rem;max-width:44em}
+.levels{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 18px}
+.level-btn{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 20px;font:inherit;font-weight:780;cursor:pointer;min-height:48px}
+.level-btn[aria-pressed="true"]{border-color:var(--lc);background:var(--lbg);color:var(--lon)}
+.level-panel{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--lc,#C96F7B);border-radius:var(--radius);padding:26px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.level-panel h3{font-size:1.5rem}.level-panel p{color:var(--muted);margin-top:6px;max-width:40em}
+.level-nums{display:flex;gap:26px;text-align:center}.level-nums b{font-size:1.9rem;display:block}
+.level-nums span{color:var(--muted);font-size:.86rem}
+.free-tag{display:inline-block;background:#DCE7D2;color:#2F4A38;font-weight:800;font-size:.8rem;border-radius:999px;padding:4px 12px;margin-left:10px;vertical-align:middle}
+[data-theme="dark"] .free-tag{background:#2A3D30;color:#DCE9DC}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.feat.wide{grid-column:span 2}
+.feat .ic{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:1.35rem;margin-bottom:16px;background:var(--accent-bg)}
+[data-theme="dark"] .feat .ic{background:#2A1E22}
+.feat h3{font-size:1.22rem;margin-bottom:8px}.feat p{color:var(--muted)}.feat .jp{font-size:1.6rem;font-weight:750}
+.gallery{display:flex;gap:18px;overflow-x:auto;padding:30px 4px 18px;scroll-snap-type:x mandatory}
+.gallery figure{flex:0 0 238px;scroll-snap-align:start}
+.gallery img{width:100%;height:auto;border-radius:26px;border:1px solid var(--line);box-shadow:0 14px 34px rgba(34,48,42,.13);display:block}
+.gallery figcaption{color:var(--muted);font-size:.9rem;margin-top:10px;text-align:center;font-weight:620}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.plan.premium{border:2px solid var(--moss)}.plan h3{font-size:1.45rem}
+.plan .price{color:var(--muted);margin:6px 0 18px}
+.plan ul{list-style:none;padding:0;display:grid;gap:11px}
+.plan li{padding-left:30px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--moss);font-weight:900}
+.faq{margin-top:30px;display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+summary{font-weight:760;cursor:pointer;font-size:1.05rem}details p{color:var(--muted);margin-top:10px}
+.final{margin:80px 0 0;background:var(--moss);color:#F2EFE3;border-radius:36px;padding:56px 34px;text-align:center}
+[data-theme="dark"] .final{background:#1E2A21;color:#F0EBDD;border:1px solid var(--line)}
+.final p{opacity:.88;max-width:36em;margin:0 auto}.final .cta-row{justify-content:center}
+.final .store-btn{background:#F2EFE3;color:#22302A}
+footer{padding:44px 0 54px;color:var(--muted);font-size:.94rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+footer nav{display:flex;gap:20px;margin-left:auto}
+footer a{text-decoration:none;font-weight:650}footer a:hover{text-decoration:underline}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.hero{padding-top:40px}.hero-grid{grid-template-columns:1fr;gap:40px}.stats{grid-template-columns:repeat(2,1fr)}.bento{grid-template-columns:1fr}.feat.wide{grid-column:auto}.plans{grid-template-columns:1fr}.level-panel{grid-template-columns:1fr}.cf1{left:0}.cf2{right:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.petal{animation:none}.reveal{opacity:1;transform:none;transition:none}.phone .screen img{transition:none}.store-btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <img src="assets/icon.png" alt="Ícone do Hanami JLPT" width="40" height="40">
+ <b>Hanami JLPT</b><span class="sp"></span>
+ <button class="pillbtn" id="langBtn" type="button" aria-label="Switch language / Trocar idioma">EN</button>
+ <button class="pillbtn" id="themeBtn" type="button" aria-label="Alternar tema claro e escuro">◐</button>
+</div></header>
+<main>
+<div class="hero"><div class="wrap hero-grid">
+ <div>
+  <span class="eyebrow" data-i="eyebrow">🌸 Kana, N5 e N4 grátis e completos</span>
+  <h1 data-i="h1">Do kana ao N1,<br><span class="hl">um card de cada vez.</span></h1>
+  <p class="lede" data-i="lede">Flashcards, gramática, quiz, simulado e plano até a prova — tudo para o JLPT em um só app, em português e inglês, funcionando offline.</p>
+  <div class="cta-row" id="storeCtas"></div>
+  <p class="cta-note" data-i="ctaNote"><b>Grátis para começar:</b> kana, N5 e N4 completos, sem cartão. Premium libera N3–N1 e os recursos avançados.</p>
+ </div>
+ <div class="phone-zone">
+  <span class="petal" style="width:26px;height:26px;background:#C96F7B;left:6%;top:2%"></span>
+  <span class="petal" style="width:18px;height:18px;background:#7A9A4E;right:8%;top:16%;animation-delay:-4s"></span>
+  <span class="petal" style="width:22px;height:22px;background:#C46A3A;left:12%;bottom:6%;animation-delay:-7s"></span>
+  <div class="phone"><div class="screen" id="heroScreen">
+   <img class="on" src="assets/hero-pt-1.webp" alt="Tela inicial do Hanami JLPT com revisões do dia" fetchpriority="high">
+   <img src="assets/hero-pt-4.webp" alt="Card de revisão com mnemônico por kanji" loading="lazy">
+   <img src="assets/hero-pt-6.webp" alt="Simulado JLPT com cronômetro" loading="lazy">
+  </div></div>
+  <div class="chip-float cf1"><span data-i="chip1">Revisão espaçada</span><small data-i="chip1s">no dia certo, sem esquecer</small></div>
+  <div class="chip-float cf2">7.808 <span data-i="chip2">palavras</span><small>N5 → N1</small></div>
+ </div>
+</div>
+<div class="wrap"><div class="stats">
+ <div class="stat"><b>208</b><span data-i="st1">sílabas de kana</span></div>
+ <div class="stat"><b>7.808</b><span data-i="st2">palavras N5–N1</span></div>
+ <div class="stat"><b>526</b><span data-i="st3">pontos de gramática</span></div>
+ <div class="stat"><b>100%</b><span data-i="st4">offline depois de baixar</span></div>
+</div></div></div>
 
+<section><div class="wrap reveal">
+ <p class="kicker" data-i="lvK">Cada nível, uma estação</p>
+ <h2 data-i="lvH">Comece onde você está. Vá até o N1.</h2>
+ <p class="sub" data-i="lvS">Toque em um nível para ver o que tem dentro. Kana, N5 e N4 são grátis e completos — vocabulário, gramática, quiz e revisão, sem travar no meio.</p>
+ <div class="levels" id="levelBtns" role="group" aria-label="Níveis JLPT"></div>
+ <div class="level-panel" id="levelPanel"></div>
+</div></section>
+
+<section><div class="wrap reveal">
+ <p class="kicker" data-i="ftK">Feito para lembrar</p>
+ <h2 data-i="ftH">Não é só virar card.</h2>
+ <div class="bento">
+  <article class="feat wide"><div class="ic">🧠</div><h3 data-i="f1h">Mnemônico para cada kanji</h3>
+   <p><span class="jp">食べる</span> — <span data-i="f1p">cada kanji ganha uma história visual, e palavras com dois ou mais kanjis ganham também a história dos kanjis juntos. Você lembra do significado porque lembra da cena.</span></p></article>
+  <article class="feat"><div class="ic">🔁</div><h3 data-i="f2h">Revisão espaçada do seu jeito</h3><p data-i="f2p">Intervalos ajustáveis, meta diária de cards novos e ordem de revisão configurável. O app mostra o que vence hoje; você só estuda.</p></article>
+  <article class="feat"><div class="ic">🧩</div><h3 data-i="f3h">Gramática dentro da frase</h3><p data-i="f3p">Cada frase de exemplo vem quebrada componente por componente, com tradução e função de cada parte — padrões compostos tratados como unidade, não fatiados.</p></article>
+  <article class="feat"><div class="ic">🔊</div><h3 data-i="f4h">Áudio em cada card</h3><p data-i="f4p">Palavra, tradução e frases com voz natural em kana, N5 e N4. Nos demais níveis e no inglês, a voz do seu aparelho lê para você.</p></article>
+  <article class="feat"><div class="ic">⏱️</div><h3 data-i="f5h">Quiz e simulado com cronômetro</h3><p data-i="f5p">Quiz em 4 modos — múltipla escolha, escuta, completar frase e digitar leitura — e simulado estendido de 50 questões para medir prontidão sem chute.</p></article>
+  <article class="feat wide"><div class="ic">🗓️</div><h3 data-i="f6h">Plano até o dia da prova</h3><p data-i="f6p">Informe a data e o nível: o plano conta tudo o que falta desde o N5 até o seu nível, calcula os cards novos por dia e recalcula sem dívida quando um dia escapa. Lembrete só se a meta do dia não foi cumprida.</p></article>
+  <article class="feat"><div class="ic">🔍</div><h3 data-i="f7h">Busca que entende você</h3><p data-i="f7p">Procure em japonês, kana, romaji ou português. Favoritos e estatísticas por deck mostram onde você está forte e onde revisar mais.</p></article>
+ </div>
+</div></section>
+
+<section><div class="wrap reveal">
+ <p class="kicker" data-i="glK">Por dentro do app</p>
+ <h2 data-i="glH">Telas reais, sem maquiagem.</h2>
+ <div class="gallery" id="gallery"></div>
+</div></section>
+
+<section><div class="wrap reveal">
+ <p class="kicker" data-i="plK">Grátis e Premium</p>
+ <h2 data-i="plH">Comece grátis. Avance quando quiser.</h2>
+ <p class="sub" data-i="plS">Card que você já estudou nunca trava de novo. O Premium abre caminho novo — não cobra pelo que você já aprendeu.</p>
+ <div class="plans">
+  <article class="plan"><h3 data-i="freeH">Grátis</h3><p class="price" data-i="freeP">Para sempre, sem cartão</p>
+   <ul><li data-i="free1">Kana completo: 208 sílabas com áudio e quiz</li>
+   <li data-i="free2">N5 e N4 completos: vocabulário e gramática</li>
+   <li data-i="free3">Revisão espaçada e meta diária</li>
+   <li data-i="free4">Quiz e simulado mini</li>
+   <li data-i="free5">Funciona offline, em português e inglês</li></ul></article>
+  <article class="plan premium"><h3>Premium 🌸</h3><p class="price" data-i="premP">Mensal, anual ou vitalício — na loja do seu aparelho</p>
+   <ul><li data-i="prem1">Tudo do grátis, mais N3, N2 e N1 completos</li>
+   <li data-i="prem2">Simulado estendido de 50 questões</li>
+   <li data-i="prem3">Plano até o dia da prova</li>
+   <li data-i="prem4">Quiz sem limite</li>
+   <li data-i="prem5">Estatísticas detalhadas por deck</li></ul></article>
+ </div>
+</div></section>
+
+<section><div class="wrap reveal">
+ <p class="kicker">FAQ</p>
+ <h2 data-i="faqH">Perguntas diretas, respostas diretas.</h2>
+ <div class="faq" id="faq"></div>
+ <div class="final">
+  <h2 data-i="finH">Sua primeira revisão é hoje.</h2>
+  <p data-i="finP">Baixe grátis, estude kana, N5 e N4 completos e sinta o ritmo. O caminho até o N1 está no mesmo app, quando você chegar lá.</p>
+  <div class="cta-row" id="storeCtas2"></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <span>© 2027 Hanami JLPT · <span data-i="foot">Feito por Yoshida, no Japão</span></span>
+ <nav>
+  <a href="https://edseiji777.github.io/privacidade.html" data-i="priv">Privacidade</a>
+  <a href="https://edseiji777.github.io/termos.html" data-i="terms">Termos</a>
+  <a href="mailto:yoshidev777@gmail.com" data-i="contact">Contato</a>
+ </nav>
+</div></footer>
+<script>
+/* ============================================================
+   LINKS DAS LOJAS — cole aqui os links reais no lançamento.
+   Enquanto estiverem como "#", os botões aparecem com a
+   aparência final, mas não levam a lugar nenhum.
+   ============================================================ */
+const STORE_LINKS = {
+  googlePlay: "#",  // ex.: https://play.google.com/store/apps/details?id=com.yoshida.jlpt_flashcards
+  appStore:   "#"   // ex.: https://apps.apple.com/app/id0000000000
+};
+const LEVELS=[
+{id:"KANA",name:{pt:"Kana — comece aqui",en:"Kana — start here"},color:"#3E7C74",bg:"#DCEEEA",on:"#2F6B62",free:true,words:"208",grammar:"—",
+ desc:{pt:"Hiragana e katakana completos: básicos, dakuten, handakuten e yōon, com mnemônico, áudio e quiz de reconhecer e digitar. Antes do N5, sem pressa.",en:"Complete hiragana and katakana: basic, dakuten, handakuten and yōon, with mnemonics, audio and recognition/typing quizzes. Before N5, at your pace."}},
+{id:"N5",name:{pt:"JLPT N5 · Sakura",en:"JLPT N5 · Sakura"},color:"#C96F7B",bg:"#F7E3E0",on:"#8A3B52",free:true,words:"674",grammar:"81",
+ desc:{pt:"O primeiro degrau: palavras do dia a dia, frases simples e a gramática que sustenta tudo o resto. Áudio natural em cada card.",en:"The first step: everyday words, simple sentences and the grammar everything else stands on. Natural audio on every card."}},
+{id:"N4",name:{pt:"JLPT N4 · Matcha",en:"JLPT N4 · Matcha"},color:"#7A9A4E",bg:"#E2EAD3",on:"#4A6128",free:true,words:"630",grammar:"98",
+ desc:{pt:"Conversas reais começam aqui: mais vocabulário, gramática de ligação e frases que você ouve na rua, no trabalho e em anime.",en:"Real conversation starts here: more vocabulary, connecting grammar and sentences you hear on the street, at work and in anime."}},
+{id:"N3",name:{pt:"JLPT N3 · Índigo",en:"JLPT N3 · Indigo"},color:"#4A6FA5",bg:"#DCE4EF",on:"#33517A",free:false,words:"1.658",grammar:"101",
+ desc:{pt:"A ponte para o japonês de verdade: textos mais longos, nuances de significado e o vocabulário que separa o básico do intermediário.",en:"The bridge to real Japanese: longer texts, shades of meaning and the vocabulary that separates basic from intermediate."}},
+{id:"N2",name:{pt:"JLPT N2 · Momiji",en:"JLPT N2 · Momiji"},color:"#C46A3A",bg:"#F6E0D2",on:"#8A4520",free:false,words:"1.776",grammar:"123",
+ desc:{pt:"O nível que abre portas de trabalho e estudo no Japão: leitura densa, gramática formal e precisão de palavra por palavra.",en:"The level that opens doors to work and study in Japan: dense reading, formal grammar and word-by-word precision."}},
+{id:"N1",name:{pt:"JLPT N1 · Ameixa",en:"JLPT N1 · Plum"},color:"#7A5C9E",bg:"#E7DCEC",on:"#533E73",free:false,words:"3.070",grammar:"123",
+ desc:{pt:"O topo: vocabulário abstrato, expressões idiomáticas e a gramática dos textos mais exigentes da prova.",en:"The top: abstract vocabulary, idiomatic expressions and the grammar of the exam's most demanding texts."}}];
+const I18N={
+pt:{eyebrow:"🌸 Kana, N5 e N4 grátis e completos",h1:'Do kana ao N1,<br><span class="hl">um card de cada vez.</span>',
+lede:"Flashcards, gramática, quiz, simulado e plano até a prova — tudo para o JLPT em um só app, em português e inglês, funcionando offline.",
+ctaNote:"<b>Grátis para começar:</b> kana, N5 e N4 completos, sem cartão. Premium libera N3–N1 e os recursos avançados.",
+chip1:"Revisão espaçada",chip1s:"no dia certo, sem esquecer",chip2:"palavras",
+st1:"sílabas de kana",st2:"palavras N5–N1",st3:"pontos de gramática",st4:"offline depois de baixar",
+lvK:"Cada nível, uma estação",lvH:"Comece onde você está. Vá até o N1.",
+lvS:"Toque em um nível para ver o que tem dentro. Kana, N5 e N4 são grátis e completos — vocabulário, gramática, quiz e revisão, sem travar no meio.",
+ftK:"Feito para lembrar",ftH:"Não é só virar card.",f1h:"Mnemônico para cada kanji",
+f1p:"cada kanji ganha uma história visual, e palavras com dois ou mais kanjis ganham também a história dos kanjis juntos. Você lembra do significado porque lembra da cena.",
+f2h:"Revisão espaçada do seu jeito",f2p:"Intervalos ajustáveis, meta diária de cards novos e ordem de revisão configurável. O app mostra o que vence hoje; você só estuda.",
+f3h:"Gramática dentro da frase",f3p:"Cada frase de exemplo vem quebrada componente por componente, com tradução e função de cada parte — padrões compostos tratados como unidade, não fatiados.",
+f4h:"Áudio em cada card",f4p:"Palavra, tradução e frases com voz natural em kana, N5 e N4. Nos demais níveis e no inglês, a voz do seu aparelho lê para você.",
+f5h:"Quiz e simulado com cronômetro",f5p:"Quiz em 4 modos — múltipla escolha, escuta, completar frase e digitar leitura — e simulado estendido de 50 questões para medir prontidão sem chute.",
+f6h:"Plano até o dia da prova",f6p:"Informe a data e o nível: o plano conta tudo o que falta desde o N5 até o seu nível, calcula os cards novos por dia e recalcula sem dívida quando um dia escapa. Lembrete só se a meta do dia não foi cumprida.",
+f7h:"Busca que entende você",f7p:"Procure em japonês, kana, romaji ou português. Favoritos e estatísticas por deck mostram onde você está forte e onde revisar mais.",
+glK:"Por dentro do app",glH:"Telas reais, sem maquiagem.",plK:"Grátis e Premium",plH:"Comece grátis. Avance quando quiser.",
+plS:"Card que você já estudou nunca trava de novo. O Premium abre caminho novo — não cobra pelo que você já aprendeu.",
+freeH:"Grátis",freeP:"Para sempre, sem cartão",free1:"Kana completo: 208 sílabas com áudio e quiz",
+free2:"N5 e N4 completos: vocabulário e gramática",free3:"Revisão espaçada e meta diária",
+free4:"Quiz e simulado mini",free5:"Funciona offline, em português e inglês",
+premP:"Mensal, anual ou vitalício — na loja do seu aparelho",prem1:"Tudo do grátis, mais N3, N2 e N1 completos",
+prem2:"Simulado estendido de 50 questões",prem3:"Plano até o dia da prova",prem4:"Quiz sem limite",
+prem5:"Estatísticas detalhadas por deck",faqH:"Perguntas diretas, respostas diretas.",
+finH:"Sua primeira revisão é hoje.",finP:"Baixe grátis, estude kana, N5 e N4 completos e sinta o ritmo. O caminho até o N1 está no mesmo app, quando você chegar lá.",
+foot:"Feito por Yoshida, no Japão",priv:"Privacidade",terms:"Termos",contact:"Contato",
+getOn:"Baixar no",downloadOn:"Baixar na",freeTag:"GRÁTIS",words:"palavras",grammar:"gramática",
+gallery:["Tudo para o JLPT em um só app","Comece do zero: kana com áudio","Do kana ao N1, completo","Mnemônico por kanji","Gramática dentro da frase","Simulado com cronômetro","Plano até a prova","Busca, favoritos e estatísticas"],
+faq:[["Preciso saber kana para começar?","Não. O app começa do kana: 208 sílabas de hiragana e katakana com mnemônico, áudio e quiz, antes de qualquer palavra do N5."],
+["Funciona sem internet?","Sim. Depois de baixar, o estudo é 100% offline: cards, áudio, quiz, simulado e plano moram no seu aparelho."],
+["O que é grátis de verdade?","Kana, N5 e N4 completos — vocabulário, gramática, revisão e quiz — sem prazo e sem cartão. O Premium libera os cards novos de N3 a N1, o simulado estendido, o plano até a prova, quiz sem limite e estatísticas por deck."],
+["Posso estudar em português e inglês?","Sim, os dois idiomas completos sobre o mesmo progresso. Troque quando quiser, sem perder nada."],
+["Onde fica meu progresso?","No seu aparelho. Recomendamos manter o backup do sistema ligado; trocar de celular sem backup pode significar recomeçar."]]},
+en:{eyebrow:"🌸 Kana, N5 and N4 free and complete",h1:'From kana to N1,<br><span class="hl">one card at a time.</span>',
+lede:"Flashcards, grammar, quizzes, mock exams and a study plan to exam day — everything for the JLPT in one app, in English and Portuguese, fully offline.",
+ctaNote:"<b>Free to start:</b> complete kana, N5 and N4, no card required. Premium unlocks N3–N1 and the advanced tools.",
+chip1:"Spaced repetition",chip1s:"on the right day, before you forget",chip2:"words",
+st1:"kana syllables",st2:"words N5–N1",st3:"grammar points",st4:"offline after download",
+lvK:"Each level, a season",lvH:"Start where you are. Go to N1.",
+lvS:"Tap a level to see what's inside. Kana, N5 and N4 are free and complete — vocabulary, grammar, quizzes and review, with nothing locked halfway.",
+ftK:"Built to be remembered",ftH:"More than flipping cards.",f1h:"A mnemonic for every kanji",
+f1p:"every kanji gets a visual story, and words with two or more kanjis also get the story of the kanjis together. You remember the meaning because you remember the scene.",
+f2h:"Spaced repetition, your way",f2p:"Adjustable intervals, a daily new-card goal and configurable review order. The app shows what's due today; you just study.",
+f3h:"Grammar inside the sentence",f3p:"Every example sentence is broken down component by component, with translation and the role of each part — compound patterns treated as one unit, never sliced apart.",
+f4h:"Audio on every card",f4p:"Word, translation and sentences in a natural voice for kana, N5 and N4. In the other levels and in English, your device voice reads for you.",
+f5h:"Quizzes and timed mock exams",f5p:"Quizzes in 4 modes — multiple choice, listening, sentence completion and typing the reading — plus an extended 50-question mock exam to measure readiness without guessing.",
+f6h:"A plan to exam day",f6p:"Enter the date and level: the plan counts everything left from N5 up to your level, works out new cards per day and recalculates with no debt when a day slips. A reminder only if today's goal isn't met.",
+f7h:"Search that understands you",f7p:"Search in Japanese, kana, romaji or English. Favorites and per-deck statistics show where you're strong and where to review more.",
+glK:"Inside the app",glH:"Real screens, no makeup.",plK:"Free and Premium",plH:"Start free. Advance when ready.",
+plS:"A card you've already studied never locks again. Premium opens new road — it doesn't charge you for what you've already learned.",
+freeH:"Free",freeP:"Forever, no card required",free1:"Complete kana: 208 syllables with audio and quizzes",
+free2:"Complete N5 and N4: vocabulary and grammar",free3:"Spaced repetition and daily goal",
+free4:"Quizzes and mini mock exam",free5:"Works offline, in English and Portuguese",
+premP:"Monthly, yearly or lifetime — in your device store",prem1:"Everything free, plus complete N3, N2 and N1",
+prem2:"Extended 50-question mock exam",prem3:"Study plan to exam day",prem4:"Unlimited quizzes",
+prem5:"Detailed per-deck statistics",faqH:"Straight questions, straight answers.",
+finH:"Your first review is today.",finP:"Download free, study complete kana, N5 and N4 and feel the rhythm. The road to N1 is in the same app, when you get there.",
+foot:"Made by Yoshida, in Japan",priv:"Privacy",terms:"Terms",contact:"Contact",
+getOn:"Get it on",downloadOn:"Download on the",freeTag:"FREE",words:"words",grammar:"grammar",
+gallery:["Everything for the JLPT in one app","Start from zero: kana with audio","From kana to N1, complete","A mnemonic for every kanji","Grammar inside the sentence","Timed mock exam","Plan to exam day","Search, favorites and statistics"],
+faq:[["Do I need kana to start?","No. The app starts with kana: 208 hiragana and katakana syllables with mnemonics, audio and quizzes, before any N5 word."],
+["Does it work without internet?","Yes. After downloading, studying is 100% offline: cards, audio, quizzes, mock exams and your plan live on your device."],
+["What's really free?","Complete kana, N5 and N4 — vocabulary, grammar, review and quizzes — with no time limit and no card. Premium unlocks new N3–N1 cards, the extended mock exam, the exam plan, unlimited quizzes and per-deck statistics."],
+["Can I study in English and Portuguese?","Yes, both languages complete over the same progress. Switch whenever you like, lose nothing."],
+["Where does my progress live?","On your device. We recommend keeping your system backup on; switching phones without a backup may mean starting over."]]}};
+const playSVG='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19c0 .6.7 1 1.2.6l10.6-9.5c.4-.3.4-.9 0-1.2L5.2 1.9C4.7 1.5 4 1.9 4 2.5zm13.9 7.2-2.4 2.3 2.4 2.3 2.9-1.6c.8-.5.8-1.5 0-2l-2.9-1zM6.3 3.1l8 7.2 2-1.9-10-5.3zm0 17.8 10-5.3-2-1.9-8 7.2z"/></svg>';
+const appleSVG='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.03-2.89 2.36-4.27 2.47-4.34-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.5.96 1.39 2.1 2.95 3.6 2.89 1.45-.06 2-.93 3.74-.93s2.24.93 3.77.9c1.56-.02 2.55-1.41 3.5-2.8 1.1-1.61 1.55-3.17 1.58-3.25-.04-.02-3.03-1.16-3.07-4.61zM14.16 4.06c.8-.97 1.34-2.31 1.19-3.65-1.15.05-2.55.77-3.38 1.74-.74.86-1.39 2.23-1.22 3.55 1.29.1 2.6-.65 3.41-1.64z"/></svg>';
+let lang=(localStorage.getItem('hanami-lang')||(navigator.language||'pt').slice(0,2))==='en'?'en':'pt';
+let curLevel=1;
+function storeButtons(){const t=I18N[lang];
+ const play=`<a class="store-btn" href="${STORE_LINKS.googlePlay}" aria-label="Google Play">${playSVG}<span><small>${t.getOn}</small><strong>Google Play</strong></span></a>`;
+ const apple=`<a class="store-btn" href="${STORE_LINKS.appStore}" aria-label="App Store">${appleSVG}<span><small>${t.downloadOn}</small><strong>App Store</strong></span></a>`;
+ const html=/iPhone|iPad|iPod/.test(navigator.userAgent)?apple+play:play+apple;
+ document.getElementById('storeCtas').innerHTML=html;
+ document.getElementById('storeCtas2').innerHTML=html;}
+function renderLevels(){const t=I18N[lang];
+ document.getElementById('levelBtns').innerHTML=LEVELS.map((l,i)=>`<button type="button" class="level-btn" data-i="${i}" aria-pressed="${i===curLevel}" style="--lc:${l.color};--lbg:${l.bg};--lon:${l.on}">${l.id}</button>`).join('');
+ document.querySelectorAll('.level-btn').forEach(b=>b.onclick=()=>{curLevel=+b.dataset.i;renderLevels();});
+ const l=LEVELS[curLevel],p=document.getElementById('levelPanel');
+ p.style.setProperty('--lc',l.color);
+ p.innerHTML=`<div><h3>${l.name[lang]}${l.free?`<span class="free-tag">${t.freeTag}</span>`:''}</h3><p>${l.desc[lang]}</p></div><div class="level-nums"><div><b>${l.words}</b><span>${l.id==='KANA'?(lang==='pt'?'sílabas':'syllables'):t.words}</span></div><div><b>${l.grammar}</b><span>${t.grammar}</span></div></div>`;}
+function renderGallery(){const t=I18N[lang];
+ document.getElementById('gallery').innerHTML=t.gallery.map((cap,i)=>`<figure><img src="assets/shot-${lang}-${i+1}.webp" alt="${cap}" loading="lazy" width="640" height="1138"><figcaption>${cap}</figcaption></figure>`).join('');}
+function renderFaq(){document.getElementById('faq').innerHTML=I18N[lang].faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');}
+function applyLang(){const t=I18N[lang];
+ document.documentElement.lang=lang==='pt'?'pt-BR':'en';
+ document.querySelectorAll('[data-i]').forEach(el=>{const k=el.dataset.i;if(t[k])el.innerHTML=t[k];});
+ document.getElementById('langBtn').textContent=lang==='pt'?'EN':'PT';
+ document.title=lang==='pt'?'Hanami JLPT — Flashcards de japonês do kana ao N1':'Hanami JLPT — Japanese flashcards from kana to N1';
+ const imgs=document.querySelectorAll('#heroScreen img');
+ [1,4,6].forEach((n,i)=>{imgs[i].src=`assets/hero-${lang}-${n}.webp`;});
+ storeButtons();renderLevels();renderGallery();renderFaq();
+ localStorage.setItem('hanami-lang',lang);}
+document.getElementById('langBtn').onclick=()=>{lang=lang==='pt'?'en':'pt';applyLang();};
+function setTheme(th){document.documentElement.dataset.theme=th;localStorage.setItem('hanami-theme',th);}
+setTheme(localStorage.getItem('hanami-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+document.getElementById('themeBtn').onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+const heroImgs=[...document.querySelectorAll('#heroScreen img')];let hi=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ setInterval(()=>{heroImgs[hi].classList.remove('on');hi=(hi+1)%heroImgs.length;heroImgs[hi].classList.add('on');},3400);}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+applyLang();
+</script>
+</body>
+</html>
